@@ -270,8 +270,8 @@ importers:
         specifier: ^6.0.0
         version: 6.0.0(@swc/core@1.16.30)(supports-color@7.2.0)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.109.0)(tsx@4.23.15)(yaml@2.9.1))
       got:
-        specifier: ^16.3.0
-        version: 16.3.0
+        specifier: ^16.3.1
+        version: 16.3.1
       immer:
         specifier: ^11.2.14
         version: 11.2.14
@@ -2566,8 +2566,8 @@ packages:
     resolution: {integrity: sha512-6tfZ91bOr7bOXnK7PRDCGBLa1H4U080YHNaAQ2KsMGlLEzRbk44nsZF2E1IeRc3vtJHPVbKCYgdFbaGO2ljd8g==}
     engines: {node: '>=10.19.0'}
 
-  got@16.3.0:
-    resolution: {integrity: sha512-Of/SbWYLYfyplJhvPONjmtmBSbI0Xf8cqiQZvb+UQh3S1IFj9T+8UBAKWPIy52Q8lM9xNqB2HrPy97Q9/BFHsw==}
+  got@16.3.1:
+    resolution: {integrity: sha512-H3SyD3m+Fi6JFZumyYcoFsHBwQe0XJCjehROEK58rG9RYsKDjdAafvCuLJUCN8UkmeRSlGbm+ggO5s6pcMs75Q==}
     engines: {node: '>=22'}
 
   graceful-fs@4.2.12:
@@ -6184,7 +6184,7 @@ snapshots:
       p-cancelable: 2.1.1
       responselike: 2.0.1
 
-  got@16.3.0:
+  got@16.3.1:
     dependencies:
       '@sindresorhus/is': 8.1.0
       byte-counter: 0.1.0
