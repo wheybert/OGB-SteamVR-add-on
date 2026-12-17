@@ -1,0 +1,14 @@
+minimumReleaseAge: 10080
+storeDir: .pnpm-store
+cacheDir: .pnpm-store/cache
+packageImportMethod: copy
+minimumReleaseAgeExclude:
+  - '@ttsc/*'
+  - ttsc
+allowBuilds:
+  '@parcel/watcher': false
+  '@serialport/bindings-cpp': false
+  '@swc/core': false
+  electron-winstaller: false
+  esbuild: false
+  native-reg: false

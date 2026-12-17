@@ -1,0 +1,14 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react"
+  },
+  "include": [
+    "./**/*",
+    "../plugins/*/frontend/**/*",
+    "../plugins/*/shared/**/*"
+  ],
+  "exclude": [
+    "webpack.config.js"
+  ]
+}
